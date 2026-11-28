@@ -15,11 +15,11 @@
             "id": 7270538,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T19:17:27Z",
+            "last_commit": "2026-11-28T11:43:19Z",
             "open_issues": 606,
             "owner": "ankitects",
             "repo": "anki",
-            "stars": 33070,
+            "stars": 33090,
             "topics": []
           },
           "first_seen": "2026-08-28T22:13:40.548Z"
@@ -36,11 +36,11 @@
             "id": 7716883,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T20:54:03Z",
-            "open_issues": 720,
+            "last_commit": "2026-11-28T19:22:14Z",
+            "open_issues": 716,
             "owner": "ankidroid",
             "repo": "Anki-Android",
-            "stars": 12352,
+            "stars": 12359,
             "topics": [
               "android",
               "anki",
@@ -73,10 +73,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-09-15T01:10:09Z",
-            "open_issues": 646,
+            "open_issues": 647,
             "owner": "donnemartin",
             "repo": "system-design-primer",
-            "stars": 379487,
+            "stars": 379597,
             "topics": [
               "design",
               "design-patterns",
@@ -244,11 +244,11 @@
             "id": 59382176,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T19:30:28Z",
+            "last_commit": "2026-11-28T02:28:45Z",
             "open_issues": 0,
             "owner": "FooSoft",
             "repo": "anki-connect",
-            "stars": 2093,
+            "stars": 2097,
             "topics": [
               "anki"
             ]
@@ -434,7 +434,7 @@
             "id": 589735484,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-23T10:07:01Z",
+            "last_commit": "2026-11-28T11:30:49Z",
             "open_issues": 6,
             "owner": "CravingCrates",
             "repo": "AnkiCollab-Plugin",
@@ -850,7 +850,7 @@
                 "open_issues": 17,
                 "owner": "corollari",
                 "repo": "ankiTab",
-                "stars": 202,
+                "stars": 201,
                 "topics": [
                   "anki",
                   "anki-flashcards",
@@ -939,7 +939,7 @@
                 "open_issues": 2,
                 "owner": "lervag",
                 "repo": "apy",
-                "stars": 365,
+                "stars": 366,
                 "topics": [
                   "anki",
                   "cli",
@@ -1330,7 +1330,7 @@
                 "open_issues": 38,
                 "owner": "kerrickstaley",
                 "repo": "genanki",
-                "stars": 2830,
+                "stars": 2831,
                 "topics": [
                   "anki",
                   "anki-flashcards"
@@ -1539,7 +1539,7 @@
             "open_issues": 10,
             "owner": "pranavdeshai",
             "repo": "anki-prettify",
-            "stars": 554,
+            "stars": 555,
             "topics": [
               "anki",
               "dark-theme",
@@ -1566,7 +1566,7 @@
             "open_issues": 7,
             "owner": "ikkz",
             "repo": "anki-eco",
-            "stars": 122,
+            "stars": 123,
             "topics": [
               "addon",
               "anki",
@@ -1629,7 +1629,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:05:30.763Z",
+    "last_updated": "2026-11-28T19:55:12.416Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Anki add-ons, decks and resources",
@@ -1641,7 +1641,7 @@
       "open_issues": 28,
       "owner": "tianshanghong",
       "repo": "awesome-anki",
-      "stars": 2125,
+      "stars": 2126,
       "topics": [
         "anki",
         "anki-addon",
