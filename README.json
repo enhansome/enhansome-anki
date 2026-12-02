@@ -15,11 +15,11 @@
             "id": 7270538,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T15:12:57Z",
-            "open_issues": 616,
+            "last_commit": "2026-12-01T14:05:48Z",
+            "open_issues": 622,
             "owner": "ankitects",
             "repo": "anki",
-            "stars": 33138,
+            "stars": 33172,
             "topics": []
           },
           "first_seen": "2026-08-28T22:13:40.548Z"
@@ -36,11 +36,11 @@
             "id": 7716883,
             "language": "Kotlin",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T13:54:53Z",
-            "open_issues": 727,
+            "last_commit": "2026-12-01T19:31:05Z",
+            "open_issues": 729,
             "owner": "ankidroid",
             "repo": "Anki-Android",
-            "stars": 12366,
+            "stars": 12373,
             "topics": [
               "android",
               "anki",
@@ -73,10 +73,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-09-15T01:10:09Z",
-            "open_issues": 647,
+            "open_issues": 648,
             "owner": "donnemartin",
             "repo": "system-design-primer",
-            "stars": 379876,
+            "stars": 380042,
             "topics": [
               "design",
               "design-patterns",
@@ -111,7 +111,7 @@
             "open_issues": 60,
             "owner": "anki-geo",
             "repo": "ultimate-geography",
-            "stars": 1204,
+            "stars": 1206,
             "topics": [
               "anki",
               "brain-brew",
@@ -138,7 +138,7 @@
             "open_issues": 0,
             "owner": "taivop",
             "repo": "anki-decks",
-            "stars": 257,
+            "stars": 258,
             "topics": [
               "anki",
               "flashcards"
@@ -214,7 +214,7 @@
             "open_issues": 8,
             "owner": "open-spaced-repetition",
             "repo": "fsrs4anki",
-            "stars": 4154,
+            "stars": 4155,
             "topics": [
               "anki",
               "anki-addon",
@@ -244,11 +244,11 @@
             "id": 59382176,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T00:51:19Z",
+            "last_commit": "2026-12-01T19:14:56Z",
             "open_issues": 0,
             "owner": "FooSoft",
             "repo": "anki-connect",
-            "stars": 2103,
+            "stars": 2106,
             "topics": [
               "anki"
             ]
@@ -434,7 +434,7 @@
             "id": 589735484,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T11:30:49Z",
+            "last_commit": "2026-12-02T10:39:37Z",
             "open_issues": 6,
             "owner": "CravingCrates",
             "repo": "AnkiCollab-Plugin",
@@ -489,7 +489,7 @@
             "open_issues": 68,
             "owner": "roxgib",
             "repo": "anki-contanki",
-            "stars": 72,
+            "stars": 73,
             "topics": [
               "anki",
               "anki-addon"
@@ -1327,10 +1327,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2024-12-30T20:31:50Z",
-                "open_issues": 38,
+                "open_issues": 40,
                 "owner": "kerrickstaley",
                 "repo": "genanki",
-                "stars": 2833,
+                "stars": 2837,
                 "topics": [
                   "anki",
                   "anki-flashcards"
@@ -1629,7 +1629,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T01:48:44.618Z",
+    "last_updated": "2026-12-02T10:43:09.699Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Anki add-ons, decks and resources",
@@ -1641,7 +1641,7 @@
       "open_issues": 32,
       "owner": "tianshanghong",
       "repo": "awesome-anki",
-      "stars": 2127,
+      "stars": 2128,
       "topics": [
         "anki",
         "anki-addon",
